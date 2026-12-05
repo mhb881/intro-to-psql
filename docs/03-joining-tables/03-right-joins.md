@@ -1,4 +1,4 @@
-# Joining Tables — Right Joins
+# Joining Tables — Right Joins（右连接）
 
 本节介绍三种相对少用的 JOIN：**RIGHT JOIN、FULL OUTER JOIN 和 CROSS JOIN**。重点不是记住所有 JOIN 的写法，而是理解它们分别保留哪些行，以及什么时候真正需要它们。
 

@@ -1,4 +1,4 @@
-# Joining Tables — Orphaned Data
+# Joining Tables — Orphaned Data（孤立数据）
 
 本节讨论 JOIN 查询中一个容易被忽略的问题：**INNER JOIN 可能导致原本有效的数据消失。**
 
