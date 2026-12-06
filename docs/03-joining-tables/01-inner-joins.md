@@ -52,13 +52,14 @@
 两张表通过下面的关系建立联系：
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": true}}}%%
 flowchart LR
-    %% 节点定义
-    U("users 表")
-    ID(["id（主键 PK）"])
-    R("建立关联")
-    UID(["user_id（外键 FK）"])
-    P("posts 表")
+    %% 节点定义（用 div 包裹确保文字绝对居中）
+    U("<div style='text-align:center; line-height:1.4;'>users 表</div>")
+    ID(["<div style='text-align:center; line-height:1.4;'>id（主键 PK）</div>"])
+    R("<div style='text-align:center; line-height:1.4;'>建立关联</div>")
+    UID(["<div style='text-align:center; line-height:1.4;'>user_id（外键 FK）</div>"])
+    P("<div style='text-align:center; line-height:1.4;'>posts 表</div>")
 
     %% 连线
     U --> ID --> R --> UID --> P

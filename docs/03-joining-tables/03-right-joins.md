@@ -78,16 +78,17 @@ FULL OUTER JOIN users ON users.id = posts.user_id;
 结果结构示意：
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": true}}}%%
 flowchart TB
-    F["FULL OUTER JOIN"]
+    F["<div style='text-align:center; line-height:1.4;'>FULL OUTER JOIN</div>"]
 
-    F --> M["匹配成功"]
-    F --> P["只有 posts"]
-    F --> U["只有 users"]
+    F --> M["<div style='text-align:center; line-height:1.4;'>匹配成功</div>"]
+    F --> P["<div style='text-align:center; line-height:1.4;'>只有 posts</div>"]
+    F --> U["<div style='text-align:center; line-height:1.4;'>只有 users</div>"]
 
-    M --> M1["用户 + 文章"]
-    P --> P1["文章 + NULL 用户字段"]
-    U --> U1["NULL 文章字段 + 用户"]
+    M --> M1["<div style='text-align:center; line-height:1.4;'>用户 + 文章</div>"]
+    P --> P1["<div style='text-align:center; line-height:1.4;'>文章 + NULL 用户字段</div>"]
+    U --> U1["<div style='text-align:center; line-height:1.4;'>NULL 文章字段 + 用户</div>"]
 
     classDef matched fill:#DDF3E4,stroke:#27834A,color:#174D2D
     classDef unmatched fill:#FFF0D8,stroke:#C48A24,color:#6B4815
